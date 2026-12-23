@@ -1,3 +1,4 @@
+create database if not exists sql_project;
 use sql_project;
 
 create table customers (customer_id    int primary key, customer_name  varchar(100) not null, city varchar(50) not null default 'unknown', 
